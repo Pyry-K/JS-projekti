@@ -1,0 +1,36 @@
+/* .animate__animated.animate__bounce {
+  --animate-duration: 2s;
+  --animate-delay: 4s;
+} */
+#bounce {
+  --animate-duration: 3s;
+  /*animate__animated animate__pulse animate__infinite*/
+}
+
+/* yleinen nopeus - muutetaan lopuksi*/
+:root {
+  --animate-duration: 0.2s;
+}
+
+/*
+animate__animated animate__pulse animate__infinite
+
+ensiksi on html versio, sitten css versio
+
+animate__delay-2s	2s
+animate__delay-3s	3s
+animate__delay-4s	4s
+animate__delay-5s	5s
+--animate-delay: 0.5s;
+
+animate__slow	2s
+animate__slower	3s
+animate__fast	800ms
+animate__faster	500ms
+
+animate__repeat-1	1
+animate__repeat-2	2
+animate__repeat-3	3
+animate__infinite	infinite
+--animate-repeat: 2;
+*/

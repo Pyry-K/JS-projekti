@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Character Creator 2.0</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animaatiot.css">
+    <!-- Iconi nettisivulle -->
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="img\icon.png"
+    />
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <script src="js/script.todo.js" defer></script>
+    <script src="js/script.api.js" defer></script>
+    <script src="js/skins.js" defer></script>
+    <script src="js/script.new.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1 class="animate__animated animate__fadeIn">Character Creator 2.0</h1>
+    </header>
+    <main>
+        <!-- Nykyinen kortti osio -->
+        <h2 class="animate__animated animate__fadeIn animate__delay-1s">Store and manage created characters here:</h2>
+        <br>
+        <!-- kortissa ne tiedot mitä creatorin lopussa lukee -->
+        <div class="animate__animated animate__fadeIn animate__delay-1s" id="nykyinenKortti"></div>
+        <button id = "previous-button" class="animate__animated animate__fadeIn animate__delay-1s">
+            <!-- Ekassa kohdassa taakse nappi voisi olla harmaa tai jotain, mallia "if first, set background #H4RM44"-->
+            ←
+        </button>
+        <button id = "next-button" class="animate__animated animate__fadeIn animate__delay-1s">
+            →
+        </button>
+        <br>
+        <br>
+        <button id = "remove-Button" class="animate__animated animate__fadeIn animate__delay-1s">
+            Remove from the list
+        </button>
+        <!-- Kaikki kortit eli tehtävät yhteensä -->
+        <h3 id="total" class="animate__animated animate__fadeIn animate__delay-1s">Total characters: 0</h3>
+        <br>
+    <h2 id="bounce" class="animate__animated animate__pulse animate__infinite">It looks like you dont have any characters created!</h2>
+    <!-- tähän funktiona tarkistetaan lista (kts. r33) ja sitten tekstiin 2s delay -->
+    <a class="animate__animated animate__fadeIn animate__delay-2s" href="creator.html">Create new character here</a>
+        <br>
+        <br>
+        <br>
+        <!-- Skini muokkaus osio -->
+        <section id="customize">
+            <h2 class="animate__animated animate__fadeIn animate__delay-3s">Customization</h2>
+            <!-- Teema menun voi ottaa näkyviin napista -->
+            <button class="animate__animated animate__fadeIn animate__delay-3s" id="customizationToggle" type="button">
+                Customize
+            </button>
+            <div id="customizationMenu" hidden>
+                <!-- Taustan värinvaihto -->
+                <label for="backgroundColor">Background</label>
+                <select class= "defMenu" id="backgroundColor">
+                    <option value="#FABC43">RPG</option>
+                    <option value="#1E6C9A">Azure</option>
+                    <option value="#302F6C">Twilight</option>
+                    <option value="#1B2C0B">Wise Mystical Tree</option>
+                    <option value="#EDEDED">Snow White</option>
+                    <option value="#944ABD">Wonderland</option>
+                    <option value="#3A4C64">Red Grave</option>
+                </select>
+                <!-- Boxien taustan värinvaihto -->
+                <label for="boxColor">Box</label>
+                <select class= "defMenu" id="boxColor">
+                    <option value="#FABC43">RPG</option>
+                    <option value="#36A0C8">Azure</option>
+                    <option value="#504BB7">Twilight</option>
+                    <option value="#939060">Wise Mystical Tree</option>
+                    <option value="#B1B2B4">Snow White</option>
+                    <option value="#E166B8">Wonderland</option>
+                    <option value="#99A9CD">Red Grave</option>
+                </select>
+                <!-- Tekstin värinvaihto -->
+                <label for="textColor">Text</label>
+                <select class= "defMenu" id="textColor">
+                    <option value="#FABC43">RPG</option>
+                    <option value="#EFFFFF">Azure</option>
+                    <option value="#C2FFFE">Twilight</option>
+                    <option value="#D3FFBB">Wise Mystical Tree</option>
+                    <option value="#BD262B">Snow White</option>
+                    <option value="#DABD18">Wonderland</option>
+                    <option value="#5E0906">Red Grave</option>
+                </select>
+                <!-- Eri värikombinaatioita on yhteensä 4116 -->
+                <br>
+            </div>
+        </section>
+    <br>
+  </body>
+</html>
