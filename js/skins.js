@@ -54,3 +54,5 @@ textColor.addEventListener("change", function () {
   document.documentElement.style.setProperty("--color-text", textColor.value);
   localStorage.setItem("textColor", textColor.value);
 });
+
+
