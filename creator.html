@@ -14,11 +14,14 @@
     />
     <link rel="stylesheet"
         href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/hover.css/2.3.1/css/hover-min.css">
     <script src="js/script.todo.js" defer></script>
     <script src="js/script.api.js" defer></script>
     <script src="js/skins.js" defer></script>
-    <script src="js/script.new.js" defer></script>
     <script src="js/colors.js" defer></script>
+    <!-- <script src="js/card-localStorage.js" defer></script> -->
+    <script src="js/koklaus.js" defer></script>
 </head>
 <body>
     <header>
@@ -35,13 +38,13 @@
         <br>
         <input type="text" id="nameInput" placeholder="Type your character's name">
         <br>
-        <button class="animate__animated animate__fadeIn animate__delay-2s" type="submit" id="nameButton">Confirm</button>
+        <button class="animate__animated animate__fadeIn animate__delay-2s hvr-grow" type="submit" id="nameButton">Confirm</button>
     </form>
     <br>
     <!-- hahmon rodun valinta osio -->
-    <p id="p2" class="animate__animated animate__fadeIn animate__delay-3s">Then we need your character's species. Different species have unique traits and abilities, and most importantly, <i>The Looks.</i></p>
+    <p id="p2" class="animate__animated animate__fadeIn animate__delay-3s hvr-grow">Then we need your character's species. Different species have unique traits and abilities, and most importantly, <i>The Looks.</i></p>
     <br>
-    <button id="RaceButton" class="animate__animated animate__fadeIn animate__delay-3s">Choose your species!</button>
+    <button id="RaceButton" class="animate__animated animate__fadeIn animate__delay-3s hvr-grow">Choose your species!</button>
     <br>
     <br>
     <div id= "RaceSelect" hidden = "true">
@@ -57,36 +60,36 @@
     <br>
     <!-- hahmon class valinta osio -->
     <p id = "p2" class="animate__animated animate__fadeIn animate__delay-4s">Last of all, choose your character's class! Think this is like a profession. Different classes have different skills and playstyles.</p>
-    <button id="selectClass" class="animate__animated animate__fadeIn animate__delay-4s">Choose your class!</button>
+    <button id="selectClass" class="animate__animated animate__fadeIn animate__delay-4s hvr-grow">Choose your class!</button>
     <div class = "ClassSelect" id="ClassSelect" hidden = "true">
         <h2>What is your character's class?</h2>
         <div class="classGrid" id="classGrid">
-            <button class="classOption" data-class="Barbarian">
+            <button class="classOption hvr-grow" data-class="Barbarian">
                 <img src="img/barbarian.png" alt="Barbarian">
                 <span>Barbarian</span>
             </button>
 
-        <button class="classOption" data-class="Bard">
+        <button class="classOption hvr-grow" data-class="Bard">
             <img src="img/bard.png" alt="Bard">
             <span>Bard</span>
         </button>
 
-        <button class="classOption" data-class="Cleric">
+        <button class="classOption hvr-grow" data-class="Cleric">
             <img src="img/cleric.png" alt="Cleric">
             <span>Cleric</span>
         </button>
 
-        <button class="classOption" data-class="Druid">
+        <button class="classOption hvr-grow" data-class="Druid">
             <img src="img/druid.png" alt="Druid">
             <span>Druid</span>
         </button>
 
-        <button class="classOption" data-class="Fighter">
+        <button class="classOption hvr-grow" data-class="Fighter">
             <img src="img/fighter.png" alt="Fighter">
             <span>Fighter</span>
         </button>
         
-        <button class="classOption" data-class="Monk">
+        <button class="classOption hvr-grow" data-class="Monk">
             <img src="img/monk.png" alt="Monk">
             <span>Monk</span>
         </button>
@@ -96,32 +99,32 @@
         <p>Druid - Druid's love for nature allowes them to use healing magic or turn themselves into animals to fight for the nature.</p>
         <p>Fighter - Fighters are highly skilled in the use of weapons and armor, making them a tough frontline in combat.</p>
         <p>Monk - Monks are skilled in unarmed combat and can use their agility and speed to outmaneuver their opponents.</p>
-        <button class="classOption" data-class="Paladin">
+        <button class="classOption hvr-grow" data-class="Paladin">
             <img src="img/paladin.png" alt="Paladin">
             <span>Paladin</span>
         </button>
         
-        <button class="classOption" data-class="Ranger">
+        <button class="classOption hvr-grow" data-class="Ranger">
             <img src="img/ranger.png" alt="Ranger">
             <span>Ranger</span>
         </button>
         
-        <button class="classOption" data-class="Rogue">
+        <button class="classOption hvr-grow" data-class="Rogue">
             <img src="img/rogue.png" alt="Rogue">
             <span>Rogue</span>
         </button>
         
-        <button class="classOption" data-class="Sorcerer">
+        <button class="classOption hvr-grow" data-class="Sorcerer">
             <img src="img/sorcrer.png" alt="Sorcerer">
             <span>Sorcerer</span>
         </button>
         
-        <button class="classOption" data-class="Warlock">
+        <button class="classOption hvr-grow" data-class="Warlock">
             <img src="img/warlock.png" alt="Warlock">
             <span>Warlock</span>
         </button>
         
-        <button class="classOption" data-class="Wizard">
+        <button class="classOption hvr-grow" data-class="Wizard">
             <img src="img/wizard.png" alt="Wizard">
             <span>Wizard</span>
         </button>
@@ -134,7 +137,11 @@
         </div>
     </div>
     <!-- overview hahmosta -->
-    <button id="overviewButton" class="myButton" hidden>Overview</button>
+    <br>
+    <br>
+    <br>
+    <br>
+    <button id="overviewButton" class="animate__animated animate__fadeIn animate__delay-5s myButton hvr-grow" hidden>Overview</button>
     <div class="overview" id="overviewOutput"></div>
   </body>
 </html>

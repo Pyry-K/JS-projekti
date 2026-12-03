@@ -8,7 +8,10 @@ const requestOptions = {
   headers: myHeaders,
   redirect: "follow"
 };
-
+const removeButton = document.querySelector("#remove-Button");
+removeButton.addEventListener("click", function() {
+    localStorage.removeItem("characterData");
+});
 // hahmon tiedot tulevat tänne. Taulukon indekseissä on seuraavat tiedot: 0 = name, 1 = race, 2 = class
 const characterData = []
 
@@ -68,6 +71,18 @@ overviewButton.addEventListener("click", function() {
         return;
     }
     overviewOutput.textContent = `${characterData[0]}, go forth brave ${characterData[1]}, for thy are a ${characterData[2]}!`;
+    if (characterData[0] === undefined || characterData[1] === undefined || characterData[2] === undefined) {
+        alert("Character information is incomplete!");
+        return;
+    }
+
+    let characters = JSON.parse(localStorage.getItem("characters")) || [];
+
+    characters.push([...characterData]);
+
+    localStorage.setItem("characters", JSON.stringify(characters));
+
+    alert("Character saved!");
 });
 
 // hahmon luokan valinta osio.

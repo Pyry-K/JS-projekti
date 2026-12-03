@@ -14,11 +14,14 @@
     />
     <link rel="stylesheet"
         href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/hover.css/2.3.1/css/hover-min.css">
     <script src="js/script.todo.js" defer></script>
     <script src="js/script.api.js" defer></script>
     <script src="js/skins.js" defer></script>
-    <script src="js/script.new.js" defer></script>
     <script src="js/colors.js" defer></script>
+    <!-- <script src="js/card-localStorage.js" defer></script> -->
+    <script src="js/koklaus.js" defer></script>
 </head>
 <body>
     <header>
@@ -28,18 +31,22 @@
         <!-- Nykyinen kortti osio -->
         <h2 class="animate__animated animate__fadeIn animate__delay-1s">Store and manage created characters here:</h2>
         <br>
+        <h1 id="characterName"></h1>
+        <p id="characterRace"></p>
+        <p id="characterClass"></p>
+        <br>
         <!-- kortissa ne tiedot mitä creatorin lopussa lukee -->
         <div class="animate__animated animate__fadeIn animate__delay-1s" id="nykyinenKortti"></div>
-        <button id = "previous-button" class="animate__animated animate__fadeIn animate__delay-1s">
+        <button id = "previous-button" class="animate__animated animate__fadeIn animate__delay-1s hvr-grow">
             <!-- Ekassa kohdassa taakse nappi voisi olla harmaa tai jotain, mallia "if first, set background #H4RM44"-->
             ←
         </button>
-        <button id = "next-button" class="animate__animated animate__fadeIn animate__delay-1s">
+        <button id = "next-button" class="animate__animated animate__fadeIn animate__delay-1s hvr-grow">
             →
         </button>
         <br>
         <br>
-        <button id = "remove-Button" class="animate__animated animate__fadeIn animate__delay-1s">
+        <button id = "remove-Button" class="animate__animated animate__fadeIn animate__delay-1s hvr-float">
             Remove from the list
         </button>
         <!-- Kaikki kortit eli tehtävät yhteensä -->
@@ -55,7 +62,7 @@
         <section id="customize">
             <h2 class="animate__animated animate__fadeIn animate__delay-3s">Customization</h2>
             <!-- Teema menun voi ottaa näkyviin napista -->
-            <button class="animate__animated animate__fadeIn animate__delay-3s" id="customizationToggle" type="button">
+            <button class="animate__animated animate__fadeIn animate__delay-3s hvr-float" id="customizationToggle" type="button">
                 Customize
             </button>
             <div id="customizationMenu" hidden>
