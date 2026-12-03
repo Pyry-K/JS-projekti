@@ -1,4 +1,3 @@
-
 const myHeaders = new Headers();
 myHeaders.append("Accept", "application/json");
 
@@ -8,10 +7,6 @@ const requestOptions = {
   headers: myHeaders,
   redirect: "follow"
 };
-const removeButton = document.querySelector("#remove-Button");
-removeButton.addEventListener("click", function() {
-    localStorage.removeItem("characterData");
-});
 // hahmon tiedot tulevat tänne. Taulukon indekseissä on seuraavat tiedot: 0 = name, 1 = race, 2 = class
 const characterData = []
 
@@ -66,23 +61,23 @@ const overviewOutput = document.querySelector("#overviewOutput");
 
 // overview painike, joka tarkistaa onko characterData taulukossa kaikki tiedot ja jos on, se näyttää ne overviewOutput elementissä.
 overviewButton.addEventListener("click", function() {
+
     if (characterData[0] === undefined || characterData[1] === undefined || characterData[2] === undefined) {
         alert("Please make sure to select a name, race, and class for your character before viewing the overview.");
         return;
     }
-    overviewOutput.textContent = `${characterData[0]}, go forth brave ${characterData[1]}, for thy are a ${characterData[2]}!`;
-    if (characterData[0] === undefined || characterData[1] === undefined || characterData[2] === undefined) {
-        alert("Character information is incomplete!");
-        return;
-    }
 
+    // Haetaan aikaisemmat hahmot
     let characters = JSON.parse(localStorage.getItem("characters")) || [];
 
+    // Lisätään uusi hahmo
     characters.push([...characterData]);
 
+    // Tallennetaan kaikki hahmot
     localStorage.setItem("characters", JSON.stringify(characters));
 
-    alert("Character saved!");
+    // Siirrytään etusivulle
+    window.location.href = "index.html";
 });
 
 // hahmon luokan valinta osio.
@@ -100,7 +95,7 @@ ClassButton.addEventListener("click", function() {
 const classOptions = document.querySelectorAll(".classOption");
 classOptions.forEach(option => {
     option.addEventListener("click", function() {
-        const selectedClass = option.textContent;
+        const selectedClass = option.dataset.class;
         characterData[2] = selectedClass;
         classOptions.forEach(opt => opt.disabled = true);
         overviewButton.hidden = false;

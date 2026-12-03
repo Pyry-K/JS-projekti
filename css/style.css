@@ -62,10 +62,10 @@ p {
     cursor: pointer;
     font-size: 1.2rem;
 }
-#myButton:hover, #selectClass:hover, #RaceButton:hover, #nameButton:hover, #overviewButton:hover {
+#myButton:hover, #selectClass:hover, #RaceButton:hover, #nameButton:hover, #overviewButton:hover, #selectRace:hover {
     opacity: 0.8;
 }
-#nameButton {
+#nameButton, #selectRace {
     justify-content: center;
     width: 100px;
     height: 35px;
@@ -213,17 +213,14 @@ label {
     font-size: 28px;
 }
 /* form boksi eli mihin tehtävä laitetaan, ja se myöhemmin näytetään. Lisäksi muodenkin boksien tausta */
-#nykyinenKortti{
+#nykyinenKortti, #characterCard{
     background-color: var(--color-box);
     color: var(--color-text);
     border: 2px solid var(--color-text);
     padding: 5px;
     margin: 15px auto;
-    display: flex;
-    justify-content: center;
-    align-items: center;
     width: 250px;
-    height: 130px;
+    height: 200px;
 }
 /* kosmetiikka menun sisältö */
 #customizationMenu {

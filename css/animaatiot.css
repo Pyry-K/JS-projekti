@@ -11,7 +11,9 @@
 :root {
   --animate-duration: 0.1s;
 }
-
+body {
+    overflow-x: hidden;
+}
 /*
 animate__animated animate__pulse animate__infinite
 

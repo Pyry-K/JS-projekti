@@ -16,19 +16,19 @@
         href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
     <link rel="stylesheet"
         href="https://cdnjs.cloudflare.com/ajax/libs/hover.css/2.3.1/css/hover-min.css">
-    <script src="js/script.todo.js" defer></script>
     <script src="js/script.api.js" defer></script>
     <script src="js/skins.js" defer></script>
     <script src="js/colors.js" defer></script>
     <!-- <script src="js/card-localStorage.js" defer></script> -->
-    <script src="js/koklaus.js" defer></script>
+    <script src="js/localStorage.js" defer></script>
+    <script src="js/cards.js" defer></script>
 </head>
 <body>
     <header>
         <h1 class="animate__animated animate__fadeIn">Character Creator 2.0</h1>
     </header>
     <h2 class="animate__animated animate__fadeIn animate__delay-1s">Create your new favorite character here:</h2>
-    <a class="animate__animated animate__fadeIn animate__delay-1s" href="index.html">Back to homepage</a>
+    <a class="animate__animated animate__fadeIn animate__delay-1s hvr-grow" href="index.html">Back to homepage</a>
     <p class="animate__animated animate__fadeIn animate__delay-1s">---------------------------------</p>
     <br>
     <br>
@@ -38,11 +38,11 @@
         <br>
         <input type="text" id="nameInput" placeholder="Type your character's name">
         <br>
-        <button class="animate__animated animate__fadeIn animate__delay-2s hvr-grow" type="submit" id="nameButton">Confirm</button>
+        <button class="animate__animated animate__fadeIn animate__delay-2s hvr-grow" type="button" id="nameButton">Confirm</button>
     </form>
     <br>
     <!-- hahmon rodun valinta osio -->
-    <p id="p2" class="animate__animated animate__fadeIn animate__delay-3s hvr-grow">Then we need your character's species. Different species have unique traits and abilities, and most importantly, <i>The Looks.</i></p>
+    <p id="p2" class="animate__animated animate__fadeIn animate__delay-3s">Then we need your character's species. Different species have unique traits and abilities, and most importantly, <i>The Looks.</i></p>
     <br>
     <button id="RaceButton" class="animate__animated animate__fadeIn animate__delay-3s hvr-grow">Choose your species!</button>
     <br>
@@ -53,7 +53,7 @@
         <select class="defMenu" id="outputApi">
         </select>
       </div>
-      <button id="selectRace">Confirm</button>
+      <button class="hvr-grow" id="selectRace">Confirm</button>
     </div>
     <br>
     <br>
@@ -141,7 +141,7 @@
     <br>
     <br>
     <br>
-    <button id="overviewButton" class="animate__animated animate__fadeIn animate__delay-5s myButton hvr-grow" hidden>Overview</button>
+    <button id="overviewButton" class="animate__animated animate__fadeIn animate__delay-5s myButton hvr-grow" hidden>Save Character</button>
     <div class="overview" id="overviewOutput"></div>
   </body>
 </html>

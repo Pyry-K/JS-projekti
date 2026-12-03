@@ -16,12 +16,12 @@
         href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
     <link rel="stylesheet"
         href="https://cdnjs.cloudflare.com/ajax/libs/hover.css/2.3.1/css/hover-min.css">
-    <script src="js/script.todo.js" defer></script>
     <script src="js/script.api.js" defer></script>
     <script src="js/skins.js" defer></script>
     <script src="js/colors.js" defer></script>
     <!-- <script src="js/card-localStorage.js" defer></script> -->
-    <script src="js/koklaus.js" defer></script>
+    <script src="js/localStorage.js" defer></script>
+    <script src="js/cards.js" defer></script>
 </head>
 <body>
     <header>
@@ -31,12 +31,12 @@
         <!-- Nykyinen kortti osio -->
         <h2 class="animate__animated animate__fadeIn animate__delay-1s">Store and manage created characters here:</h2>
         <br>
-        <h1 id="characterName"></h1>
-        <p id="characterRace"></p>
-        <p id="characterClass"></p>
-        <br>
         <!-- kortissa ne tiedot mitä creatorin lopussa lukee -->
-        <div class="animate__animated animate__fadeIn animate__delay-1s" id="nykyinenKortti"></div>
+        <div class="animate__animated animate__fadeIn animate__delay-1s" id="characterCard">
+            <h2 id="characterName"></h2>
+            <p>Race: <span id="characterRace"></span></p>
+            <p>Class: <span id="characterClass"></span></p>
+        </div>
         <button id = "previous-button" class="animate__animated animate__fadeIn animate__delay-1s hvr-grow">
             <!-- Ekassa kohdassa taakse nappi voisi olla harmaa tai jotain, mallia "if first, set background #H4RM44"-->
             ←
@@ -52,9 +52,13 @@
         <!-- Kaikki kortit eli tehtävät yhteensä -->
         <h3 id="total" class="animate__animated animate__fadeIn animate__delay-1s">Total characters: 0</h3>
         <br>
-    <h2 id="bounce" class="animate__animated animate__pulse animate__infinite">It looks like you dont have any characters created!</h2>
+    <div class="animate__animated animate__fadeIn animate__delay-1s">
+        <h2 id = bounce class="animate__animated animate__pulse  animate__infinite">
+            It looks like you don't have any characters created!
+        </h2>
+    </div>
     <!-- tähän funktiona tarkistetaan lista (kts. r33) ja sitten tekstiin 2s delay -->
-    <a class="animate__animated animate__fadeIn animate__delay-2s" href="creator.html">Create new character here</a>
+    <a class="animate__animated animate__fadeIn animate__delay-2s hvr-grow" href="creator.html">Create new character here</a>
         <br>
         <br>
         <br>
