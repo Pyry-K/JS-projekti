@@ -1,50 +1,14 @@
 Hei! Olen viestittely chat!
 
 
-aattelin tollasta tohon kortti osioon
-https://swiperjs.com/get-started?
-
-html rivi 34 kommentti
-
-html rivi 49 kommentti
-
-minä olen muistiinpano: animaatio.css -> r10
 
 
 
 
 
+väri previewt
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<label for="backgroundColor">Background</label>
 <select class= "defMenu" id="backgroundColor">
     <option value="#4F0300">RPG</option>
     <option value="#1E6C9A">Azure</option>
@@ -61,11 +25,11 @@ minä olen muistiinpano: animaatio.css -> r10
     <option value="#918D8C">Burning Grey</option>
     <option value="#3B0004">PROJECT</option>
     <option value="#7E0030">Apple</option>
-    <option value="000000">Black</option>
-    <option value="000000">Black</option>
-    <option value="000000">Black</option>
-    <option value="000000">Black</option>
-    <option value="000000">Black</option>
+    <option value="#F0E800">Cyber</option>
+    <option value="#F677C1">Girly</option>
+    <option value="#290947">Nightwish</option>
+    <option value="#3B3633">Misty</option>
+    <option value="#B64107">Asiimov</option>
 
 </select>
 <!-- Boxien taustan värinvaihto -->
@@ -86,11 +50,11 @@ minä olen muistiinpano: animaatio.css -> r10
     <option value="#918D8C">Burning Grey</option>
     <option value="#C2234D">PROJECT</option>
     <option value="#7BBF51">Apple</option>
-    <option value="000000">Black</option>
-    <option value="000000">Black</option>
-    <option value="000000">Black</option>
-    <option value="000000">Black</option>
-    <option value="000000">Black</option>
+    <option value="#000005">Cyber</option>
+    <option value="#F396B9">Girly</option>
+    <option value="#06F6EF">Nightwish</option>
+    <option value="#E9E3D4">Misty</option>
+    <option value="#151517">Asiimov</option>
 
 </select>
 <!-- Tekstin värinvaihto -->
@@ -111,16 +75,11 @@ minä olen muistiinpano: animaatio.css -> r10
     <option value="#261C1B">Burning Grey</option>
     <option value="#D2D0D0">PROJECT</option>
     <option value="#FF0006">Apple</option>
-    <option value="000000">Black</option>
-    <option value="000000">Black</option>
-    <option value="000000">Black</option>
-    <option value="000000">Black</option>
-    <option value="000000">Black</option>
-
-
-
-
-
+    <option value="#52A8AB">Cyber</option>
+    <option value="#F7FCFD">Girly</option>
+    <option value="#9721A8">Nightwish</option>
+    <option value="#5ED1D7">Misty</option>
+    <option value="#8E98A1">Asiimov</option>
 
 
 

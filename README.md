@@ -1,118 +1,119 @@
-# Projektin nimi
+# API-projekti -- Character Creator
+Tekijät: Pyry Karvinen ja Valtteri Lipponen
 
-**Tekijä(t):** Kirjoita tähän oma nimesi / tekijöiden nimet
+# Projektisuunnitelma ja tulevaisuus
+"Noppapeleistä kiinnostuneena pojat lähtivät kehittämään hahmon luonti ohjelmaa."
+Inspiraatio aiheeseen löytin vähän vahingossa, kun etsimme ilmaisia API järjestelmiä. Erityisesti tässä käytössä oleva D&D 5e SRD API löytyi kun etsimme peleihin liittyviä API mahdollisuuksia.
 
-## Projektisuunnitelma
+# Tarkoitus
+Sovellus luo hahmon annetuista tiedoista. Syötät nimen, lajin ja luokan. Tämä luo pohjan omatekemälle OC-hahmolle.
 
-### Projektin idea
+# Suunniteltuja (ja tässä versiossa toteutettuja) toimintoja:
+1. Nimeä hahmo
+2. Laji ja luokka
+3. Sunnitelmassa oli tukea useampaa hahmoa ja lisätä tarkempia tietoja hahmosta.
 
-Kuvaile lyhyesti, mitä sovelluksesi tekee ja kenelle se on tarkoitettu.
+# Rautalankamalli / luonnos
 
-### Suunnitellut toiminnot
+![alkuperäinen luonnos](\img\wireframe3.png)
 
-Listaa vähintään kolme sovellukseesi suunniteltua toimintoa:
+Suunniteltiin aika erillaista tulosta, mutta toimintoja vähennettiin ja katsottiin mikä jää jäljelle.
 
-- Toiminto 1
-- Toiminto 2
-- Toiminto 3
+# Verkkolinkit
+- Julkaistu sovellus: https://pyry-k.github.io/JS-projekti/ 
+- GitHub-repositorio: https://github.com/Pyry-K/API-projekti/tree/main 
+- Projektin videoesittely: 
 
-### Rautalankamalli / luonnos
+# Tietoja sovelluksesta
+Character Creatorin tarkoitus on siis tehdä pohja hahmolle, mitä sitten voi itse jalostaa myöhempää käyttöä varten.
+# Teknologiat
+Projekti ei ole teknologinen ihme. Käytössä on vain yksinkertaisimmat verkkosivun rakentamiseen vaadittavat kielet.
 
-Lisää tähän kuva käsin piirtämästäsi tai digitaalisesti tehdystä sovelluksen luonnoksesta. Luonnoksessa tulee näkyä sovelluksen pääasiallinen näkymä ja tärkeimmät elementit.
+HTML – sivun rakenne
+CSS – ulkoasu ja asettelu
+JavaScript – toiminnallisuus, DOM-skriptaus ja lomakkeiden validointi
 
-Esimerkki kuvan lisäämisestä:
+Animointiin kirjastoja
 
-![Rautalankamalli](img/wireframe.png)
+# Sovelluksen käyttöohjeet
 
-## Verkkolinkit
+1. Nimeä hahmo.
+2. Valitse hahmon laji.
+3. Valitse hahmon luokka.
+4. Iloitse uudestaa hahmostasi!
 
-- **Julkaistu sovellus:** [Lisää tähän GitHub Pages -osoite](https://yourusername.github.io/your-repository/)
-- **GitHub-repositorio:** [Lisää tähän repositorion osoite](https://github.com/yourusername/your-repository)
-- **Projektin videoesittely:** [Lisää tähän videon osoite](https://example.com/)
-
-## Tietoja sovelluksesta
-
-**[Projektin nimi]** on verkkosovellus, joka ...
-
-Kuvaile lyhyesti sovelluksen tarkoitus ja tärkeimmät toiminnot.
-
-## Teknologiat
-
-Kuvaile, mitä teknologioita käytit ja mikä niiden rooli oli projektissasi.
-
-- HTML – sivun rakenne
-- CSS – ulkoasu ja asettelu
-- JavaScript – toiminnallisuus, DOM-skriptaus ja lomakkeiden validointi
-- localStorage – tietojen tallentaminen selaimeen, jos käytit sitä
-
-## Sovelluksen käyttö
-
-Kirjoita lyhyet käyttöohjeet sovellukselle.
-
-1. Avaa julkaistu sovellus yllä olevasta linkistä.
-2. Täytä lomakkeen kentät.
-3. Lisää, muokkaa, poista tai merkitse kohteita tehdyiksi.
-4. Päivitä sivu ja tarkista, säilyvätkö tiedot selaimessa, jos käytit localStoragea.
-
-## Sovelluksen käynnistäminen paikallisesti
-
+# Sovelluksen käynnistäminen paikallisesti
 1. Kloonaa tai lataa tämä repositorio omalle koneellesi.
 2. Avaa projektikansio.
-3. Avaa `index.html` selaimessa.
+3. Avaa index.html selaimessa.
 
-## Kuvakaappaukset
-
+# Kuvakaappaukset
 Lisää tähän vähintään yksi kuvakaappaus toimivasta sovelluksestasi.
+[Sovellus toiminnassa](img/toimiva.png)
 
-Esimerkki kuvan lisäämisestä:
+# Tunnetut virheet / puutteet
+- Ei tunnettuja virheitä
 
-![Kuvakaappaus sovelluksesta](img/screenshot.png)
+# Työn jakautuminen
 
-## Tunnetut virheet / puutteet
+- Pyry: 
+    - Frontend kehitys — Suurin osa HTML:stä, alkeelliset JavaScriptit, ja projektin GitHub vastaava.
+    - UI/UX & Graphic Design — Graafiset elementit, Wireframet, CSS tyylit, ja yleinen visuaalinen ilme & esittely.
+    - Jatkokehityksen johto — Jatkokehitys, roadmap suunnittelu, ja projektin tulevaisuuden johtaminen.
+    - Laadunvarmistus ja testaus — Ominasuuksien testaus, virheiden tunnistus
+- Valtteri:
+    - JavaScript kehitys — Uusien JavaScript ominaisuuksien tekeminen ja olevien funktioiden hionta.
+    - Frontend avustus — HTML lisääminen ja projektin rakenteen laajentamista.
+    - Laadunvarmistus ja testaus — Ominasuuksien testaus, virheiden tunnistus ja ongelmien korjaaminen
+    
 
-Kerro, jos sovelluksessa on tunnettuja virheitä, puuttuvia toimintoja tai muita rajoituksia.
-
-Jos tunnettuja virheitä ei ole, kirjoita: **Ei tunnettuja virheitä.**
-
-## Työn jakautuminen
-
-*Täytä tämä osio vain, jos teit projektin parityönä.*
-
-Kuvaile, miten työ jakautui ja miten yhteistyö sujui.
-
-- Tekijä 1: ...
-- Tekijä 2: ...
-
-## Oma arvio ja oppimisen reflektointi
-
+# Oma arvio ja oppimisen reflektointi
 Pohdi työtäsi ja oppimisprosessiasi.
+- Pyry: 
+    - Missä onnistuin? Graafinen suunnittelu oli aikaa vievää, mutta onnistui todella hyvin.
+    - Mikä oli haastavaa? JavaScript oli haastavin osa.
+    - Mitä parantaisin, jos aikaa olisi enemmän? Laaajempi kokonaisuus
+    - Mitä opin HTML:stä, CSS:stä, JavaScriptistä?
+        - HTML:ssä hioin olevia taitoja
+        - CSS graafinen yleisasu parani
+        - JavaScriptissä vähän funktioita
+    - Mikä jäi epäselväksi tai mistä haluaisin oppia lisää? Projektista tuli suuniteltua suppeampi, myös js kaipaisi kehitystä
+    - Oma arvio projektista: 9/10 pistettä
+    - Tuntien määrä käytetty projektiin: +20h
 
-- Missä onnistuin?
-- Mikä oli haastavaa?
-- Mitä parantaisin, jos aikaa olisi enemmän?
-- Mitä opin HTML:stä, CSS:stä, JavaScriptistä ja DOM-skriptauksesta?
-- Mikä jäi epäselväksi tai mistä haluaisin oppia lisää?
-- Oma arvio projektista: **xx/10 pistettä**
+- Valtteri:
+    - Missä onnistuin? JavaScripti ja API data requestit onnistuivat mielestäni hyvin.
+    - Mikä oli haastavaa? Sanoisin JavaScript kuten aina.
+    - Mitä parantaisin, jos aikaa olisi enemmän? QoL asioita ja animaatioden lisäys.
+    - Mitä opin HTML:stä, CSS:stä, JavaScriptistä?
+        - HTML ei tullut tällä kertaa mitään aivan uutta.
+        - CSS perustaitojen kehitys.
+        - JS:ssä tuli opittua miten saa API requestilla dataa suoraan HTML elentteihin.
+    - Mikä jäi epäselväksi tai mistä haluaisin oppia lisää? Tuli ehkä vähän vähemmän asioita kuin aluksi suunniteltiin. Vähän suppeampi projekti.
+    - Oma arvio projektista: 8/10 pistettä
+    - Tuntien määrä käytetty projektiin: 8-10h
 
-## Lähteet ja kiitokset
+# Lähteet ja kiitokset
+Lähteet listattuna:
+- https://www.dnd5eapi.co/ 
+- https://www.w3schools.com
 
-Listaa kaikki projektissa käyttämäsi lähteet, tutoriaalit, kuvat ja koodiesimerkit.
 
 - chat gpt: visuaalisten kirjastojen haku
 
+# Kiitokset:
+
+Projekti tiimin jäsenet - Ilman teitä ei olisi onnistuttu
+
+Beta testaajat - Huippu tyyppejä apuna ja tukena läpi projektin
+Suurena apuna graafisessa suunnittelussa - cssgradient.io ja figma color picker
+ja sinä (käyttäjä).
 
 käytetyt kirjastot:
 
 - https://animate.style
 - https://ianlunn.github.io/Hover
-- https://swiperjs.com/get-started?
 
-
-
-- [Lähteen tai tutoriaalin nimi](https://example.com/)
-- [Kuvalähde](https://example.com/)
-- Käytetty tekoälytyökalu: ...
-  - Miten työkalua käytettiin: ...
 
   ## Lisenssi
 
