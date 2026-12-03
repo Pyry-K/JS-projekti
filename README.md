@@ -20,9 +20,9 @@ Sovellus luo hahmon annetuista tiedoista. Syötät nimen, lajin ja luokan. Täm�
 Suunniteltiin aika erillaista tulosta, mutta toimintoja vähennettiin ja katsottiin mikä jää jäljelle.
 
 # Verkkolinkit
-- Julkaistu sovellus: https://pyry-k.github.io/JS-projekti/ 
-- GitHub-repositorio: https://github.com/Pyry-K/API-projekti/tree/main 
-- Projektin videoesittely: 
+- Julkaistu sovellus: https://pyry-k.github.io/JS-projekti/index.html 
+- GitHub-repositorio: https://github.com/Pyry-K/JS-projekti 
+- Projektin videoesittely: https://youtu.be/HxuDQTr8xZo
 
 # Tietoja sovelluksesta
 Character Creatorin tarkoitus on siis tehdä pohja hahmolle, mitä sitten voi itse jalostaa myöhempää käyttöä varten.
